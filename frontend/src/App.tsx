@@ -70,7 +70,7 @@ const App: React.FC = () => {
               </Button>
               <h1 className="font-semibold text-lg flex items-center gap-2">
                 <Database className="h-5 w-5 text-primary" />
-                Text-to-SQL Pro
+                Web3 Vanna Pro
               </h1>
             </div>
 
