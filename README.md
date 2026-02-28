@@ -1,20 +1,20 @@
-# Text-to-SQL Pro
+# Web3 Vanna Pro
 
 [English](README.md) | [中文](README-CN.md)
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.11+-blue.svg) ![React](https://img.shields.io/badge/react-19-blue.svg) ![Vanna](https://img.shields.io/badge/AI-Vanna-orange.svg)
 
 <div align="center">
-  <img src="sources/screenshot-20260301-032051.png" alt="Text-to-SQL Pro Screenshot 1" width="100%" />
+  <img src="sources/screenshot-20260301-032051.png" alt="Web3 Vanna Pro Screenshot 1" width="100%" />
   <br/>
-  <img src="sources/screenshot-20260301-032106.png" alt="Text-to-SQL Pro Screenshot 2" width="100%" />
+  <img src="sources/screenshot-20260301-032106.png" alt="Web3 Vanna Pro Screenshot 2" width="100%" />
 </div>
 
 ## Introduction
 
-**Text-to-SQL Pro** is an enterprise-grade AI data analysis platform that transforms natural language questions into executable SQL queries. It bridges the gap between non-technical users and complex databases by leveraging Large Language Models (LLMs) and Vector Databases (RAG).
+**Web3 Vanna Pro** is an enterprise-grade AI data analysis platform that transforms natural language questions into executable SQL queries. It bridges the gap between non-technical users and complex databases by leveraging Large Language Models (LLMs) and Vector Databases (RAG).
 
-Unlike simple demo tools, Text-to-SQL Pro features a completely separated architecture with a **FastAPI** backend and a **React** frontend, offering advanced capabilities like human-in-the-loop SQL editing, automatic chart visualization, and a real-time knowledge training center.
+Unlike simple demo tools, Web3 Vanna Pro features a completely separated architecture with a **FastAPI** backend and a **React** frontend, offering advanced capabilities like human-in-the-loop SQL editing, automatic chart visualization, and a real-time knowledge training center.
 
 ## Features
 

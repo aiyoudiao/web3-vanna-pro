@@ -1,20 +1,20 @@
-# Text-to-SQL Pro
+# Web3 Vanna Pro
 
 [English](README.md) | [中文](README-CN.md)
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.11+-blue.svg) ![React](https://img.shields.io/badge/react-19-blue.svg) ![Vanna](https://img.shields.io/badge/AI-Vanna-orange.svg)
 
 <div align="center">
-  <img src="sources/screenshot-20260301-032051.png" alt="Text-to-SQL Pro Screenshot 1" width="100%" />
+  <img src="sources/screenshot-20260301-032051.png" alt="Web3 Vanna Pro Screenshot 1" width="100%" />
   <br/>
-  <img src="sources/screenshot-20260301-032106.png" alt="Text-to-SQL Pro Screenshot 2" width="100%" />
+  <img src="sources/screenshot-20260301-032106.png" alt="Web3 Vanna Pro Screenshot 2" width="100%" />
 </div>
 
 ## 项目介绍
 
-**Text-to-SQL Pro** 是一个企业级的 AI 数据分析平台，能够将自然语言问题转化为可执行的 SQL 查询。它利用大语言模型（LLM）和向量数据库（RAG）技术，弥合了非技术用户与复杂数据库之间的鸿沟。
+**Web3 Vanna Pro** 是一个企业级的 AI 数据分析平台，能够将自然语言问题转化为可执行的 SQL 查询。它利用大语言模型（LLM）和向量数据库（RAG）技术，弥合了非技术用户与复杂数据库之间的鸿沟。
 
-与简单的演示工具不同，Text-to-SQL Pro 采用了前后端分离的架构（**FastAPI** + **React**），提供了“人机协同”的 SQL 编辑、自动图表可视化以及实时的知识库训练中心等高级功能。
+与简单的演示工具不同，Web3 Vanna Pro 采用了前后端分离的架构（**FastAPI** + **React**），提供了“人机协同”的 SQL 编辑、自动图表可视化以及实时的知识库训练中心等高级功能。
 
 ## 功能特性
 
