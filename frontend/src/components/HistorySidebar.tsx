@@ -71,13 +71,13 @@ const HistorySidebar: React.FC = () => {
           {history.map((item) => (
             <div
               key={item.id}
-              className="flex flex-col gap-1 p-3 rounded-lg hover:bg-accent cursor-pointer transition-colors text-left group"
+              className="flex flex-col gap-1 p-3 rounded-lg hover:bg-accent hover:text-accent-foreground cursor-pointer transition-all border border-transparent hover:border-border text-left group"
               onClick={() => handleSelectHistory(item)}
             >
-              <div className="font-medium text-sm line-clamp-2 leading-tight group-hover:text-accent-foreground">
+              <div className="font-medium text-sm line-clamp-2 leading-tight">
                 {item.question}
               </div>
-              <div className="text-[10px] text-muted-foreground">
+              <div className="text-[10px] text-muted-foreground group-hover:text-accent-foreground/70">
                 {formatTime(item.timestamp)}
               </div>
             </div>

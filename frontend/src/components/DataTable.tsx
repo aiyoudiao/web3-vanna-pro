@@ -33,10 +33,10 @@ const DataTable: React.FC<DataTableProps> = ({ data, columns }) => {
       <CardContent className="p-0">
         <div className="max-h-[300px] overflow-auto">
           <Table>
-            <TableHeader className="sticky top-0 bg-secondary">
-              <TableRow>
+            <TableHeader className="sticky top-0 bg-muted/50 backdrop-blur-sm z-10">
+              <TableRow className="hover:bg-transparent border-b border-border">
                 {columns.map((col) => (
-                  <TableHead key={col} className="whitespace-nowrap">
+                  <TableHead key={col} className="whitespace-nowrap h-10 font-semibold text-primary">
                     {col}
                   </TableHead>
                 ))}
@@ -44,10 +44,10 @@ const DataTable: React.FC<DataTableProps> = ({ data, columns }) => {
             </TableHeader>
             <TableBody>
               {displayData.map((row, i) => (
-                <TableRow key={i}>
+                <TableRow key={i} className="hover:bg-muted/30 transition-colors border-b border-border/50">
                   {columns.map((col) => (
-                    <TableCell key={`${i}-${col}`} className="whitespace-nowrap">
-                      {row[col]?.toString() ?? <span className="text-muted-foreground italic">null</span>}
+                    <TableCell key={`${i}-${col}`} className="whitespace-nowrap py-2 text-foreground/90 font-mono text-xs">
+                      {row[col]?.toString() ?? <span className="text-muted-foreground/50 italic">null</span>}
                     </TableCell>
                   ))}
                 </TableRow>
