@@ -2,7 +2,7 @@
 
 [English](README.md) | [中文](README-CN.md)
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.11+-blue.svg) ![React](https://img.shields.io/badge/react-19-blue.svg) ![Vanna](https://img.shields.io/badge/AI-Vanna-orange.svg)
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.9+-blue.svg) ![React](https://img.shields.io/badge/react-19-blue.svg) ![Vanna](https://img.shields.io/badge/AI-Vanna-orange.svg)
 
 <div align="center">
   <img src="sources/screenshot-20260301-032051.png" alt="Web3 Vanna Pro Screenshot 1" width="100%" />
@@ -76,19 +76,28 @@ text-to-sql-pro/
 
 ## Installation
 
-### Prerequisites
--   Python 3.11+
+### Installation
+
+#### Prerequisites
+-   Python 3.9+
 -   Node.js 18+
 -   MySQL Database
 
-### 1. Backend Setup
+#### 1. Backend Setup
+
+It is **highly recommended** to use `venv` to create an isolated Python environment to avoid dependency conflicts.
 
 ```bash
 cd backend
 
-# Create virtual environment
+# Create virtual environment (Required)
 python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+
+# Activate virtual environment
+# On macOS/Linux:
+source venv/bin/activate
+# On Windows:
+# venv\Scripts\activate
 
 # Install dependencies
 pip install -r requirements.txt

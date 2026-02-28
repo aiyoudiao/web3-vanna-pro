@@ -2,7 +2,7 @@
 
 [English](README.md) | [中文](README-CN.md)
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.11+-blue.svg) ![React](https://img.shields.io/badge/react-19-blue.svg) ![Vanna](https://img.shields.io/badge/AI-Vanna-orange.svg)
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.9+-blue.svg) ![React](https://img.shields.io/badge/react-19-blue.svg) ![Vanna](https://img.shields.io/badge/AI-Vanna-orange.svg)
 
 <div align="center">
   <img src="sources/screenshot-20260301-032051.png" alt="Web3 Vanna Pro Screenshot 1" width="100%" />
@@ -77,18 +77,25 @@ text-to-sql-pro/
 ## 安装说明
 
 ### 环境要求
--   Python 3.11+
+-   Python 3.9+
 -   Node.js 18+
 -   MySQL 数据库
 
 ### 1. 后端设置
 
+**强烈建议** 使用 `venv` 创建独立的 Python 虚拟环境，以避免依赖冲突。
+
 ```bash
 cd backend
 
-# 创建虚拟环境
+# 创建虚拟环境 (必须)
 python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+
+# 激活虚拟环境
+# macOS/Linux:
+source venv/bin/activate
+# Windows:
+# venv\Scripts\activate
 
 # 安装依赖
 pip install -r requirements.txt
