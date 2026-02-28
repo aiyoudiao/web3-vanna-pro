@@ -209,3 +209,4 @@ __marimo__/
 node_modules/
 .spec/
 .DS_Store
+!sources
